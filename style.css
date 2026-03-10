@@ -1,0 +1,8 @@
+.banner{
+    background-image: url(descarga.jpg);
+    background-position: top center;
+    background-size: cover;
+    background-attachment: fixed;
+    padding: 15%;
+
+}
